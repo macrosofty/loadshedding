@@ -1,0 +1,32 @@
+{
+  "events": [
+    {
+      "start": "2026-05-22T20:00:00+02:00",
+      "end": "2026-05-22T22:30:00+02:00",
+      "note": "Stage 2"
+    },
+    {
+      "start": "2026-05-23T04:00:00+02:00",
+      "end": "2026-05-23T06:30:00+02:00",
+      "note": "Stage 2"
+    }
+  ],
+  "info": {
+    "name": "Milnerton (8)",
+    "region": "Western Cape, City of Cape Town"
+  },
+  "schedule": {
+    "days": [
+      {
+        "date": "2026-05-22",
+        "name": "Friday",
+        "stages": [
+          [],
+          ["20:00-22:30"],
+          ["10:00-12:30", "20:00-22:30"]
+        ]
+      }
+    ],
+    "source": "https://www.capetown.gov.za/"
+  }
+}

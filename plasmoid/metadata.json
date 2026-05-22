@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Macrosofty"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Know when load shedding hits your address, with a live countdown to the next slot.",
+        "Icon": "loadshedding",
+        "Id": "org.macrosofty.loadshedding",
+        "License": "Apache-2.0",
+        "Name": "Load-Shedding Aware",
+        "Version": "0.0.0",
+        "Website": "https://github.com/macrosofty/loadshedding"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

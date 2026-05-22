@@ -1,0 +1,14 @@
+{
+  "areas": [
+    {
+      "id": "capetown-8-milnerton",
+      "name": "Milnerton (8)",
+      "region": "Western Cape, City of Cape Town"
+    },
+    {
+      "id": "capetown-15-parklands",
+      "name": "Parklands (15)",
+      "region": "Western Cape, City of Cape Town"
+    }
+  ]
+}

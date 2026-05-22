@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loadshedding"
+dynamic = ["version"]
+description = "Knows when load shedding hits your address and warns before the next slot. Opt-in, SA-specific."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+# Pure stdlib core — no runtime dependencies on purpose. Keeps the AppImage
+# thin and the install honest.
+dependencies = []
+
+[project.scripts]
+loadshedding = "loadshedding.cli:main"
+
+[tool.setuptools]
+packages = ["loadshedding"]
+
+[tool.setuptools.dynamic]
+version = { file = "VERSION" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

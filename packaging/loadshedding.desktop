@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Load-Shedding Aware
+GenericName=Load-shedding warner
+Comment=Know when load shedding hits your address, and get warned early.
+Exec=loadshedding
+Icon=loadshedding
+Categories=Settings;System;
+Terminal=true
+Keywords=loadshedding;eskom;power;outage;schedule;

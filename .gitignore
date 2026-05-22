@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / web
+node_modules/
+dist/
+out/
+build/
+.cache/
+.parcel-cache/
+.next/
+.astro/
+
+# Build artefacts
+*.egg
+*.whl
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Test screenshots
+Screenshot_*.png
+
+# --- Belt-and-braces: nothing AI-toolchain-related lands in this repo ------
+# This is the curated PUBLIC mirror. The real work is built in the private
+# loadshedding-workspace repo; these patterns are defence-in-depth against ever
+# committing an AI-toolchain artefact here by accident.
+CLAUDE.md
+**/CLAUDE.md
+CLAUDE_*.md
+claude-*.md
+.claude/
+**/.claude/
+NEXT_SESSION.md
+**/NEXT_SESSION.md
+SESSION_NOTES_*.md
+**/SESSION_NOTES_*.md
+.clauditor/
+**/.clauditor/

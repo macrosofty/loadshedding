@@ -1,0 +1,7 @@
+[Unit]
+Description=Load-Shedding Aware — check the schedule and warn early
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=loadshedding check

@@ -1,0 +1,17 @@
+#!/bin/sh
+# AppRun — Load-Shedding Aware.
+#
+# Runs the bundled Python against our package. Works both as a mounted
+# AppImage (the runtime sets $APPDIR) and when the satellite installer has
+# extracted us and wrapped AppRun behind /usr/bin/loadshedding (derive the
+# root from this script's own path).
+set -eu
+
+HERE="$(dirname "$(readlink -f "$0")")"
+APPDIR="${APPDIR:-$HERE}"
+
+PY="$APPDIR/opt/python/bin/python3"
+export PYTHONPATH="$APPDIR/opt/loadshedding${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONDONTWRITEBYTECODE=1
+
+exec "$PY" -m loadshedding "$@"
